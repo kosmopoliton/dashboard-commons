@@ -6,6 +6,7 @@
 # Grundliste 4: dazu 16 Tests aus tests/vor_push.rs, die 9159b92 (Changelog-Regel) neu bringt; alle beginnen mit bereit() (Gruppe 6).
 # Grundliste 5: ohne api::pruefung::tests::bericht_ueber_alle_projekte und datenschutz::endpunkte::api_projekte_und_pruefung, die seit E2 außerhalb Windows angemeldet grün laufen (Lauf 43756712515 am Commit 7a5e2b7, v0.14.0).
 # Grundliste 6: ohne 16 Tests, die seit 099f2e9 (Tests ohne Speicher auch außerhalb von Windows) grün laufen (Lauf 46159915152 am Commit bd24d0e, v0.33.0): api::system_seiten 5, app 2, api::daten 2, api::aufgaben 2, je einer aus api::vorgaenge, api::pruefung, api::arbeiten, api::antworten, api::anstehend.
+# Grundliste 7: dazu drei Tests aus 11de36e (Farben 2b, v0.36.0), die Node brauchen und darum zu Schritt 6 gehören: bote::bau::tests::pruefe_alle_mit_gruener_kopie, bote::bau::tests::stil_hinweis_bleibt_gruen_und_zaehlt, werkzeug::pruefe::tests::gruene_kopien_mit_eigenem_ort (Lauf 46193023549).
 # Je Zeile ein Name. Zeilen mit # am Anfang und leere Zeilen zählen nicht.
 # Ein Schritt streicht nur die Zeilen seiner Namen und ändert sonst nichts.
 # Die Zuordnung zu den Schritten ist vorläufig; was ein Schritt streicht, zeigt sein Lauf.
@@ -54,9 +55,11 @@ bote::bau::tests::nur_gesamtpruefung_rot_baut_aus_der_kopie
 bote::bau::tests::nur_gesamtpruefung_rot_trifft_das_geaenderte_auch_vorn
 bote::bau::tests::nur_gruene_und_die_letzte_gruene_fassung
 bote::bau::tests::nur_umgebung_geaendert_erneuert_die_kopie
+bote::bau::tests::pruefe_alle_mit_gruener_kopie
 bote::bau::tests::rot_laesst_den_zeiger_und_nennt_die_ausgabe
 bote::bau::tests::sammel_und_je_projekt_dieselbe_rote_menge
 bote::bau::tests::stil_absturz_bei_einer_datei_macht_nicht_gruen
+bote::bau::tests::stil_hinweis_bleibt_gruen_und_zaehlt
 bote::bau::tests::stylelint_mit_err_macht_nicht_gruen
 bote::bau::tests::uebersprungen_baut_die_kopie_und_ist_nicht_rot
 bote::bau::tests::umgebung_dann_uebersprungen_dann_gruen_ohne_schuldigen
@@ -69,6 +72,7 @@ werkzeug::projektpruefung::tests::sammel_check_zeitlimit_wie_absturz
 werkzeug::projektpruefung::tests::sammel_faellt_nur_bei_absturz_je_projekt_zurueck
 werkzeug::projektpruefung::tests::vitest_rueckgabe_ohne_roten_test_ist_uebersprungen
 werkzeug::stil::tests::echter_lauf_mit_stylelint
+werkzeug::pruefe::tests::gruene_kopien_mit_eigenem_ort
 # Dazu Integrationstests: PowerShell, git und Node nur an den Orten von Windows; bereit() und
 # ueberspringen werden mit DASHBOARD_TESTS_VOLL zur Panik (vor_push, fassung_festschreiben, scanner,
 # skripte_schatten, inhalt_orte).
