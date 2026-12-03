@@ -7,6 +7,7 @@
 # Grundliste 5: ohne api::pruefung::tests::bericht_ueber_alle_projekte und datenschutz::endpunkte::api_projekte_und_pruefung, die seit E2 außerhalb Windows angemeldet grün laufen (Lauf 43756712515 am Commit 7a5e2b7, v0.14.0).
 # Grundliste 6: ohne 16 Tests, die seit 099f2e9 (Tests ohne Speicher auch außerhalb von Windows) grün laufen (Lauf 46159915152 am Commit bd24d0e, v0.33.0): api::system_seiten 5, app 2, api::daten 2, api::aufgaben 2, je einer aus api::vorgaenge, api::pruefung, api::arbeiten, api::antworten, api::anstehend.
 # Grundliste 7: dazu drei Tests aus 11de36e (Farben 2b, v0.36.0), die Node brauchen und darum zu Schritt 6 gehören: bote::bau::tests::pruefe_alle_mit_gruener_kopie, bote::bau::tests::stil_hinweis_bleibt_gruen_und_zaehlt, werkzeug::pruefe::tests::gruene_kopien_mit_eigenem_ort (Lauf 46193023549).
+# Grundliste 8: dazu ein Test aus 342ffc9 (Zeitlimit beendet den ganzen Baum, v0.37.2), der Node braucht und darum zu Schritt 6 gehört: werkzeug::scanner::tests::zeitlimit_beendet_auch_den_enkel (Lauf 47014533409, „Node fehlt“).
 # Je Zeile ein Name. Zeilen mit # am Anfang und leere Zeilen zählen nicht.
 # Ein Schritt streicht nur die Zeilen seiner Namen und ändert sonst nichts.
 # Die Zuordnung zu den Schritten ist vorläufig; was ein Schritt streicht, zeigt sein Lauf.
@@ -73,6 +74,7 @@ werkzeug::projektpruefung::tests::sammel_faellt_nur_bei_absturz_je_projekt_zurue
 werkzeug::projektpruefung::tests::vitest_rueckgabe_ohne_roten_test_ist_uebersprungen
 werkzeug::stil::tests::echter_lauf_mit_stylelint
 werkzeug::pruefe::tests::gruene_kopien_mit_eigenem_ort
+werkzeug::scanner::tests::zeitlimit_beendet_auch_den_enkel
 # Dazu Integrationstests: PowerShell, git und Node nur an den Orten von Windows; bereit() und
 # ueberspringen werden mit DASHBOARD_TESTS_VOLL zur Panik (vor_push, fassung_festschreiben, scanner,
 # skripte_schatten, inhalt_orte).
